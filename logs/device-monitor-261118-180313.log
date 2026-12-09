@@ -1,0 +1,193 @@
+18:03:13.547 > PI_FAST_FLASH_BOOT)
+18:03:13.547 > configsip: 0, SPIWP:0xee
+18:03:13.547 > clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+18:03:13.551 > mode:DIO, clock div:2
+18:03:13.554 > load:0x3fff0030,len:1184
+18:03:13.557 > load:0x40078000,len:13232
+18:03:13.559 > load:0x40080400,len:3028
+18:03:13.559 > entry 0x400805e4
+18:03:14.723 > 
+18:03:14.724 > AGOS node B | bidirectional LoRa + GPS
+18:03:14.746 > PASS: Ra-02 initialized. LISTENING.
+18:03:14.752 > Radio: 433.000 MHz BW125 kHz SF7 CR4/5 preamble=8 sync=0x12 CRC=on TX=2 dBm (configured)
+18:03:14.755 > HDR,CFG,ms,session,schema,mode,role,node,radio_ok,freq_hz,bw_hz,sf,cr,preamble,sync_word,crc,tx_dbm_cfg,build
+18:03:14.766 > HDR,NOTE,ms,session,node,text
+18:03:14.768 > HDR,NOISE,ms,session,node,samples,rssi_min_dbm,rssi_mean_dbm,rssi_max_dbm
+18:03:14.776 > HDR,TX,ms,session,node,seq,fix,bytes,tx_ms,toa_calc_ms,result
+18:03:14.780 > HDR,RX,ms,session,src_node,seq,peer_fix,bytes,rssi_dbm,snr_db,ferr_hz,result,local_fix,local_lat,local_lon,peer_lat,peer_lon,dist_m,payload
+18:03:14.792 > HDR,SUM,ms,session,src_node,src_session,run,status,expected,expected_basis,received,lost,duplicates,out_of_order,out_of_range,pdr_pct,rssi_min_dbm,rssi_mean_dbm,rssi_max_dbm,rssi_sd_db,snr_min_db,snr_mean_db,snr_max_db,snr_sd_db,ferr_mean_hz,first_rx_ms,last_rx_ms
+18:03:14.814 > HDR,GPS,ms,session,node,utc_date,utc_time,fix,lat,lon,alt_m,hdop,sat,loc_age_ms,gps_chars,checksum_ok,checksum_bad
+18:03:14.824 > HDR,FIX,ms,session,node,from,to,sat,hdop
+18:03:14.828 > HDR,TTFF,ms,session,node,ttff_ms,sat,hdop
+18:03:14.833 > CFG,1123,1A64,1,4,node,B,1,433000000,125000,7,4/5,8,0x12,1,2,Nov 18 2026 18:02:16
+18:03:14.837 > t: send GPS/status packet | g: local GPS status | h: help
+18:03:14.841 > Connect antennas and verify RF test conditions before sending. No automatic TX.
+18:03:15.090 > FIX,1386,1A64,B,NO_FIX,VALID,,
+18:03:15.090 > TTFF,1386,1A64,B,1386,,
+18:03:18.707 > LOCAL AGOS,POS,v=1,node=B,seq=0,fix=VALID,age_ms=421,lat=10.295647,lon=123.880704,sat=12 | gps_chars=3841 checksum_ok=66 checksum_bad=0 | radio=LISTENING rx=0
+18:03:23.708 > LOCAL AGOS,POS,v=1,node=B,seq=0,fix=VALID,age_ms=137,lat=10.295647,lon=123.880705,sat=12 | gps_chars=8663 checksum_ok=145 checksum_bad=0 | radio=LISTENING rx=0
+18:03:28.708 > LOCAL AGOS,POS,v=1,node=B,seq=0,fix=VALID,age_ms=145,lat=10.295648,lon=123.880705,sat=12 | gps_chars=13486 checksum_ok=225 checksum_bad=0 | radio=LISTENING rx=0
+18:03:33.708 > LOCAL AGOS,POS,v=1,node=B,seq=0,fix=VALID,age_ms=38,lat=10.295647,lon=123.880704,sat=12 | gps_chars=18309 checksum_ok=305 checksum_bad=0 | radio=LISTENING rx=0
+18:03:38.160 > TX started: node=B seq=1
+18:03:38.303 > TX complete: AGOS,POS,v=1,node=B,seq=1,fix=VALID,age_ms=354,lat=10.295645,lon=123.880704,sat=12
+18:03:38.312 > LISTENING (delivery requires peer RX output)
+18:03:38.313 > TX,24605,1A64,B,1,VALID,82,155,143.6,ok
+18:03:38.706 > LOCAL AGOS,POS,v=1,node=B,seq=1,fix=VALID,age_ms=58,lat=10.295645,lon=123.880704,sat=12 | gps_chars=23131 checksum_ok=383 checksum_bad=0 | radio=LISTENING rx=0
+18:03:43.710 > LOCAL AGOS,POS,v=1,node=B,seq=1,fix=VALID,age_ms=85,lat=10.295644,lon=123.880703,sat=12 | gps_chars=27954 checksum_ok=462 checksum_bad=0 | radio=LISTENING rx=0
+18:03:48.707 > LOCAL AGOS,POS,v=1,node=B,seq=1,fix=VALID,age_ms=32,lat=10.295645,lon=123.880703,sat=12 | gps_chars=32776 checksum_ok=541 checksum_bad=0 | radio=LISTENING rx=0
+18:03:53.709 > LOCAL AGOS,POS,v=1,node=B,seq=1,fix=VALID,age_ms=42,lat=10.295645,lon=123.880703,sat=12 | gps_chars=37599 checksum_ok=621 checksum_bad=0 | radio=LISTENING rx=0
+18:03:58.702 > LOCAL AGOS,POS,v=1,node=B,seq=1,fix=VALID,age_ms=83,lat=10.295646,lon=123.880703,sat=12 | gps_chars=42421 checksum_ok=701 checksum_bad=0 | radio=LISTENING rx=0
+18:04:00.844 > RX #1 bytes=82 RSSI=-55 dBm SNR=10.2 dB | AGOS,POS,v=1,node=A,seq=1,fix=VALID,age_ms=325,lat=10.295642,lon=123.880712,sat=12
+18:04:00.852 > RX,47135,1A64,A,1,VALID,82,-55,10.25,360,new,VALID,10.2956463,123.8807033,10.295642,123.880712,1.1,"AGOS,POS,v=1,node=A,seq=1,fix=VALID,age_ms=325,lat=10.295642,lon=123.880712,sat=12"
+18:04:03.709 > LOCAL AGOS,POS,v=1,node=B,seq=1,fix=VALID,age_ms=228,lat=10.295647,lon=123.880703,sat=12 | gps_chars=47244 checksum_ok=783 checksum_bad=0 | radio=LISTENING rx=1
+18:04:08.707 > LOCAL AGOS,POS,v=1,node=B,seq=1,fix=VALID,age_ms=319,lat=10.295648,lon=123.880703,sat=12 | gps_chars=52067 checksum_ok=866 checksum_bad=0 | radio=LISTENING rx=1
+18:04:09.474 > RX #2 bytes=101 RSSI=-108 dBm SNR=-11.8 dB | �W����͜u��uo*o��g�+x�M��JD���Ts���␏��,�␅t�踱�S*�6␚\�����␔���␃�V��Zk�.�+śb�F�]␁␎z;+��a4MS��� �ou
+18:04:09.489 > RX,55780,1A64,,,,101,-108,-11.75,-33025,unknown,VALID,10.2956483,123.8807035,,,,"\x88W\x85\xB5\xA2\xC7\xCD\x9Cu\xE1\xE8uo*o\xAA\x97g\x99+x\x9EM\xD5\xECJD\x83\x86\x81Ts\xFD\x9B\x99\x0F\xEB\xE1,\xCC\x05t\xFF\xE8\xB8\xB1\x89S*\x986\x1A\\\xEC\xC0\xF6\xF7\xB4\x14\xEF\xB6\xD2\xD1\x03\xC0V\xA3\xD3Zk\x96.\xCA+\xC5\x9Bb\xF7F\x86]\x01\x0Ez;+\xD1\xEA\xB0a4MS\xBF\x88\x99 \x9Aou\x08"
+18:04:13.706 > LOCAL AGOS,POS,v=1,node=B,seq=1,fix=VALID,age_ms=182,lat=10.295649,lon=123.880704,sat=12 | gps_chars=56889 checksum_ok=948 checksum_bad=0 | radio=LISTENING rx=2
+18:04:18.704 > LOCAL AGOS,POS,v=1,node=B,seq=1,fix=VALID,age_ms=176,lat=10.295649,lon=123.880704,sat=12 | gps_chars=61712 checksum_ok=1029 checksum_bad=0 | radio=LISTENING rx=2
+18:04:22.636 > TX started: node=B seq=2
+18:04:22.785 > TX complete: AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=213,lat=10.295649,lon=123.880704,sat=12
+18:04:22.791 > LISTENING (delivery requires peer RX output)
+18:04:22.798 > TX,69088,1A64,B,2,VALID,82,155,143.6,ok
+18:04:23.710 > LOCAL AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=296,lat=10.295650,lon=123.880704,sat=12 | gps_chars=66534 checksum_ok=1112 checksum_bad=0 | radio=LISTENING rx=2
+18:04:28.710 > LOCAL AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=158,lat=10.295651,lon=123.880705,sat=12 | gps_chars=71357 checksum_ok=1193 checksum_bad=0 | radio=LISTENING rx=2
+18:04:33.710 > LOCAL AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=175,lat=10.295651,lon=123.880705,sat=12 | gps_chars=76179 checksum_ok=1275 checksum_bad=0 | radio=LISTENING rx=2
+18:04:38.709 > LOCAL AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=250,lat=10.295650,lon=123.880705,sat=12 | gps_chars=81002 checksum_ok=1358 checksum_bad=0 | radio=LISTENING rx=2
+18:04:43.707 > LOCAL AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=179,lat=10.295649,lon=123.880706,sat=12 | gps_chars=85825 checksum_ok=1439 checksum_bad=0 | radio=LISTENING rx=2
+18:04:44.538 > RX #3 bytes=81 RSSI=-54 dBm SNR=9.2 dB | AGOS,POS,v=1,node=A,seq=2,fix=VALID,age_ms=32,lat=10.295651,lon=123.880699,sat=12
+18:04:44.544 > RX,90827,1A64,A,2,VALID,81,-54,9.25,377,new,VALID,10.2956495,123.8807055,10.295651,123.880699,0.7,"AGOS,POS,v=1,node=A,seq=2,fix=VALID,age_ms=32,lat=10.295651,lon=123.880699,sat=12"
+18:04:46.271 > RX #4 bytes=82 RSSI=-55 dBm SNR=12.0 dB | AGOS,POS,v=1,node=A,seq=3,fix=VALID,age_ms=786,lat=10.295651,lon=123.880700,sat=12
+18:04:46.281 > RX,92562,1A64,A,3,VALID,82,-55,12.00,377,new,VALID,10.2956492,123.8807058,10.295651,123.880700,0.7,"AGOS,POS,v=1,node=A,seq=3,fix=VALID,age_ms=786,lat=10.295651,lon=123.880700,sat=12"
+18:04:47.352 > RX #5 bytes=82 RSSI=-55 dBm SNR=9.8 dB | AGOS,POS,v=1,node=A,seq=4,fix=VALID,age_ms=851,lat=10.295651,lon=123.880700,sat=12
+18:04:47.360 > RX,93642,1A64,A,4,VALID,82,-55,9.75,360,new,VALID,10.2956493,123.8807060,10.295651,123.880700,0.7,"AGOS,POS,v=1,node=A,seq=4,fix=VALID,age_ms=851,lat=10.295651,lon=123.880700,sat=12"
+18:04:48.297 > RX #6 bytes=82 RSSI=-55 dBm SNR=10.0 dB | AGOS,POS,v=1,node=A,seq=5,fix=VALID,age_ms=813,lat=10.295651,lon=123.880700,sat=12
+18:04:48.305 > RX,94586,1A64,A,5,VALID,82,-55,10.00,360,new,VALID,10.2956507,123.8807075,10.295651,123.880700,0.8,"AGOS,POS,v=1,node=A,seq=5,fix=VALID,age_ms=813,lat=10.295651,lon=123.880700,sat=12"
+18:04:48.711 > LOCAL AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=261,lat=10.295652,lon=123.880709,sat=12 | gps_chars=90647 checksum_ok=1522 checksum_bad=0 | radio=LISTENING rx=6
+18:04:49.731 > RX #7 bytes=82 RSSI=-54 dBm SNR=10.2 dB | AGOS,POS,v=1,node=A,seq=6,fix=VALID,age_ms=220,lat=10.295651,lon=123.880699,sat=12
+18:04:49.741 > RX,96023,1A64,A,6,VALID,82,-54,10.25,377,new,VALID,10.2956532,123.8807102,10.295651,123.880699,1.2,"AGOS,POS,v=1,node=A,seq=6,fix=VALID,age_ms=220,lat=10.295651,lon=123.880699,sat=12"
+18:04:53.712 > LOCAL AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=312,lat=10.295657,lon=123.880714,sat=12 | gps_chars=95470 checksum_ok=1604 checksum_bad=0 | radio=LISTENING rx=7
+18:04:58.712 > LOCAL AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=75,lat=10.295662,lon=123.880718,sat=12 | gps_chars=100292 checksum_ok=1683 checksum_bad=0 | radio=LISTENING rx=7
+18:05:03.711 > LOCAL AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=86,lat=10.295666,lon=123.880720,sat=12 | gps_chars=105115 checksum_ok=1763 checksum_bad=0 | radio=LISTENING rx=7
+18:05:08.709 > LOCAL AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=262,lat=10.295670,lon=123.880726,sat=12 | gps_chars=109937 checksum_ok=1847 checksum_bad=0 | radio=LISTENING rx=7
+18:05:10.774 > RX #8 bytes=82 RSSI=-82 dBm SNR=10.2 dB | AGOS,POS,v=1,node=A,seq=7,fix=VALID,age_ms=139,lat=10.295652,lon=123.880695,sat=12
+18:05:10.774 > RX,117067,1A64,A,7,VALID,82,-82,10.25,360,new,VALID,10.2956718,123.8807250,10.295652,123.880695,4.0,"AGOS,POS,v=1,node=A,seq=7,fix=VALID,age_ms=139,lat=10.295652,lon=123.880695,sat=12"
+18:05:12.935 > RX #9 bytes=82 RSSI=-91 dBm SNR=7.5 dB | AGOS,POS,v=1,node=A,seq=8,fix=VALID,age_ms=314,lat=10.295652,lon=123.880695,sat=12
+18:05:12.942 > RX,119224,1A64,A,8,VALID,82,-91,7.50,360,new,VALID,10.2956792,123.8807202,10.295652,123.880695,4.1,"AGOS,POS,v=1,node=A,seq=8,fix=VALID,age_ms=314,lat=10.295652,lon=123.880695,sat=12"
+18:05:13.712 > LOCAL AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=226,lat=10.295682,lon=123.880719,sat=12 | gps_chars=114760 checksum_ok=1928 checksum_bad=0 | radio=LISTENING rx=9
+18:05:18.704 > LOCAL AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=230,lat=10.295716,lon=123.880707,sat=12 | gps_chars=119583 checksum_ok=2011 checksum_bad=0 | radio=LISTENING rx=9
+18:05:22.121 > RX #10 bytes=82 RSSI=-90 dBm SNR=9.0 dB | AGOS,POS,v=1,node=A,seq=9,fix=VALID,age_ms=465,lat=10.295653,lon=123.880694,sat=12
+18:05:22.135 > RX,128415,1A64,A,9,VALID,82,-90,9.00,360,new,VALID,10.2957462,123.8806972,10.295653,123.880694,10.4,"AGOS,POS,v=1,node=A,seq=9,fix=VALID,age_ms=465,lat=10.295653,lon=123.880694,sat=12"
+18:05:23.713 > LOCAL AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=324,lat=10.295767,lon=123.880694,sat=12 | gps_chars=124405 checksum_ok=2095 checksum_bad=0 | radio=LISTENING rx=10
+18:05:23.785 > RX #11 bytes=83 RSSI=-88 dBm SNR=9.8 dB | AGOS,POS,v=1,node=A,seq=10,fix=VALID,age_ms=131,lat=10.295653,lon=123.880693,sat=12
+18:05:23.793 > RX,130074,1A64,A,10,VALID,83,-88,9.75,360,new,VALID,10.2957670,123.8806943,10.295653,123.880693,12.7,"AGOS,POS,v=1,node=A,seq=10,fix=VALID,age_ms=131,lat=10.295653,lon=123.880693,sat=12"
+18:05:28.712 > LOCAL AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=434,lat=10.295825,lon=123.880679,sat=12 | gps_chars=129228 checksum_ok=2177 checksum_bad=0 | radio=LISTENING rx=11
+18:05:31.882 > RX #12 bytes=83 RSSI=-88 dBm SNR=9.8 dB | AGOS,POS,v=1,node=A,seq=11,fix=VALID,age_ms=223,lat=10.295654,lon=123.880691,sat=12
+18:05:31.889 > RX,138170,1A64,A,11,VALID,83,-88,9.75,360,new,VALID,10.2958597,123.8806717,10.295654,123.880691,23.0,"AGOS,POS,v=1,node=A,seq=11,fix=VALID,age_ms=223,lat=10.295654,lon=123.880691,sat=12"
+18:05:33.712 > LOCAL AGOS,POS,v=1,node=B,seq=2,fix=VALID,age_ms=239,lat=10.295880,lon=123.880666,sat=12 | gps_chars=134050 checksum_ok=2259 checksum_bad=0 | radio=LISTENING rx=12
+18:05:34.681 > TX started: node=B seq=3
+18:05:34.825 > TX complete: AGOS,POS,v=1,node=B,seq=3,fix=VALID,age_ms=134,lat=10.295889,lon=123.880664,sat=12
+18:05:34.832 > LISTENING (delivery requires peer RX output)
+18:05:34.835 > TX,141123,1A64,B,3,VALID,82,156,143.6,ok
+18:05:36.423 > TX started: node=B seq=4
+18:05:36.566 > TX complete: AGOS,POS,v=1,node=B,seq=4,fix=VALID,age_ms=876,lat=10.295899,lon=123.880660,sat=12
+18:05:36.567 > LISTENING (delivery requires peer RX output)
+18:05:36.577 > TX,142864,1A64,B,4,VALID,82,156,143.6,ok
+18:05:37.899 > TX started: node=B seq=5
+18:05:38.047 > TX busy; wait and type t again.
+18:05:38.047 > TX complete: AGOS,POS,v=1,node=B,seq=5,fix=VALID,age_ms=403,lat=10.295915,lon=123.880649,sat=12
+18:05:38.058 > LISTENING (delivery requires peer RX output)
+18:05:38.061 > TX,144347,1A64,B,5,VALID,82,156,143.6,ok
+18:05:38.177 > TX started: node=B seq=6
+18:05:38.321 > TX busy; wait and type t again.
+18:05:38.328 > TX complete: AGOS,POS,v=1,node=B,seq=6,fix=VALID,age_ms=685,lat=10.295915,lon=123.880649,sat=12
+18:05:38.347 > LISTENING (delivery requires peer RX output)
+18:05:38.347 > TX,144628,1A64,B,6,VALID,82,156,143.6,ok
+18:05:38.457 > TX started: node=B seq=7
+18:05:38.572 > TX busy; wait and type t again.
+18:05:38.593 > TX complete: AGOS,POS,v=1,node=B,seq=7,fix=VALID,age_ms=76,lat=10.295918,lon=123.880646,sat=12
+18:05:38.601 > LISTENING (delivery requires peer RX output)
+18:05:38.608 > TX,144898,1A64,B,7,VALID,81,156,143.6,ok
+18:05:38.695 > TX started: node=B seq=8
+18:05:38.711 > LOCAL AGOS,POS,v=1,node=B,seq=8,fix=VALID,age_ms=215,lat=10.295918,lon=123.880646,sat=12 | gps_chars=138873 checksum_ok=2340 checksum_bad=0 | radio=TX rx=12
+18:05:38.839 > TX complete: AGOS,POS,v=1,node=B,seq=8,fix=VALID,age_ms=195,lat=10.295918,lon=123.880646,sat=12
+18:05:38.847 > LISTENING (delivery requires peer RX output)
+18:05:38.848 > TX,145137,1A64,B,8,VALID,82,156,143.6,ok
+18:05:38.965 > TX started: node=B seq=9
+18:05:39.098 > TX busy; wait and type t again.
+18:05:39.111 > TX complete: AGOS,POS,v=1,node=B,seq=9,fix=VALID,age_ms=469,lat=10.295918,lon=123.880646,sat=12
+18:05:39.121 > LISTENING (delivery requires peer RX output)
+18:05:39.123 > TX,145411,1A64,B,9,VALID,82,156,143.6,ok
+18:05:39.230 > TX started: node=B seq=10
+18:05:39.376 > TX busy; wait and type t again.
+18:05:39.385 > TX complete: AGOS,POS,v=1,node=B,seq=10,fix=VALID,age_ms=737,lat=10.295918,lon=123.880646,sat=12
+18:05:39.392 > LISTENING (delivery requires peer RX output)
+18:05:39.396 > TX,145684,1A64,B,10,VALID,83,161,148.7,ok
+18:05:39.502 > TX started: node=B seq=11
+18:05:39.643 > TX complete: AGOS,POS,v=1,node=B,seq=11,fix=VALID,age_ms=91,lat=10.295920,lon=123.880645,sat=12
+18:05:39.653 > LISTENING (delivery requires peer RX output)
+18:05:39.655 > TX,145943,1A64,B,11,VALID,82,155,143.6,ok
+18:05:39.659 > TX started: node=B seq=12
+18:05:39.788 > TX busy; wait and type t again.
+18:05:39.804 > TX complete: AGOS,POS,v=1,node=B,seq=12,fix=VALID,age_ms=130,lat=10.295920,lon=123.880645,sat=12
+18:05:39.816 > LISTENING (delivery requires peer RX output)
+18:05:39.819 > TX,146106,1A64,B,12,VALID,83,160,148.7,ok
+18:05:39.931 > TX started: node=B seq=13
+18:05:40.065 > TX busy; wait and type t again.
+18:05:40.076 > TX complete: AGOS,POS,v=1,node=B,seq=13,fix=VALID,age_ms=401,lat=10.295920,lon=123.880645,sat=12
+18:05:40.087 > LISTENING (delivery requires peer RX output)
+18:05:40.089 > TX,146377,1A64,B,13,VALID,83,161,148.7,ok
+18:05:40.206 > TX started: node=B seq=14
+18:05:40.337 > TX busy; wait and type t again.
+18:05:40.352 > TX complete: AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=675,lat=10.295920,lon=123.880645,sat=12
+18:05:40.360 > LISTENING (delivery requires peer RX output)
+18:05:40.363 > TX,146651,1A64,B,14,VALID,83,161,148.7,ok
+18:05:43.712 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=306,lat=10.295922,lon=123.880644,sat=12 | gps_chars=143695 checksum_ok=2424 checksum_bad=0 | radio=LISTENING rx=12
+18:05:43.959 > RX #13 bytes=83 RSSI=-97 dBm SNR=7.0 dB | AGOS,POS,v=1,node=A,seq=12,fix=VALID,age_ms=335,lat=10.295654,lon=123.880690,sat=12
+18:05:43.970 > RX,150251,1A64,A,12,VALID,83,-97,7.00,310,new,VALID,10.2959222,123.8806435,10.295654,123.880690,30.2,"AGOS,POS,v=1,node=A,seq=12,fix=VALID,age_ms=335,lat=10.295654,lon=123.880690,sat=12"
+18:05:44.152 > RX #14 bytes=83 RSSI=-96 dBm SNR=8.2 dB | AGOS,POS,v=1,node=A,seq=13,fix=VALID,age_ms=525,lat=10.295654,lon=123.880690,sat=12
+18:05:44.160 > RX,150440,1A64,A,13,VALID,83,-96,8.25,360,new,VALID,10.2959222,123.8806435,10.295654,123.880690,30.2,"AGOS,POS,v=1,node=A,seq=13,fix=VALID,age_ms=525,lat=10.295654,lon=123.880690,sat=12"
+18:05:44.444 > RX #15 bytes=83 RSSI=-98 dBm SNR=6.8 dB | AGOS,POS,v=1,node=A,seq=14,fix=VALID,age_ms=816,lat=10.295654,lon=123.880690,sat=12
+18:05:44.452 > RX,150732,1A64,A,14,VALID,83,-98,6.75,343,new,VALID,10.2959222,123.8806433,10.295654,123.880690,30.3,"AGOS,POS,v=1,node=A,seq=14,fix=VALID,age_ms=816,lat=10.295654,lon=123.880690,sat=12"
+18:05:44.813 > RX #16 bytes=83 RSSI=-103 dBm SNR=5.5 dB | AGOS,POS,v=1,node=A,seq=15,fix=VALID,age_ms=166,lat=10.295654,lon=123.880690,sat=12
+18:05:44.829 > RX,151108,1A64,A,15,VALID,83,-103,5.50,343,new,VALID,10.2959222,123.8806433,10.295654,123.880690,30.3,"AGOS,POS,v=1,node=A,seq=15,fix=VALID,age_ms=166,lat=10.295654,lon=123.880690,sat=12"
+18:05:48.713 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=386,lat=10.295921,lon=123.880645,sat=12 | gps_chars=148518 checksum_ok=2506 checksum_bad=0 | radio=LISTENING rx=16
+18:05:53.713 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=265,lat=10.295929,lon=123.880647,sat=12 | gps_chars=153341 checksum_ok=2588 checksum_bad=0 | radio=LISTENING rx=16
+18:05:57.921 > RX #17 bytes=83 RSSI=-95 dBm SNR=9.2 dB | AGOS,POS,v=1,node=A,seq=16,fix=VALID,age_ms=252,lat=10.295655,lon=123.880689,sat=12
+18:05:57.928 > RX,164211,1A64,A,16,VALID,83,-95,9.25,343,new,VALID,10.2959355,123.8806592,10.295655,123.880689,31.4,"AGOS,POS,v=1,node=A,seq=16,fix=VALID,age_ms=252,lat=10.295655,lon=123.880689,sat=12"
+18:05:58.713 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=29,lat=10.295926,lon=123.880662,sat=12 | gps_chars=158163 checksum_ok=2665 checksum_bad=0 | radio=LISTENING rx=17
+18:06:03.713 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=717,lat=10.295885,lon=123.880671,sat=12 | gps_chars=162986 checksum_ok=2742 checksum_bad=0 | radio=LISTENING rx=17
+18:06:06.876 > RX #18 bytes=83 RSSI=-100 dBm SNR=6.5 dB | AGOS,POS,v=1,node=A,seq=17,fix=VALID,age_ms=181,lat=10.295654,lon=123.880689,sat=12
+18:06:06.886 > RX,173163,1A64,A,17,VALID,83,-100,6.50,360,new,VALID,10.2958615,123.8806730,10.295654,123.880689,23.1,"AGOS,POS,v=1,node=A,seq=17,fix=VALID,age_ms=181,lat=10.295654,lon=123.880689,sat=12"
+18:06:08.714 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=126,lat=10.295887,lon=123.880669,sat=12 | gps_chars=167808 checksum_ok=2825 checksum_bad=0 | radio=LISTENING rx=18
+18:06:13.712 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=286,lat=10.295876,lon=123.880677,sat=12 | gps_chars=172631 checksum_ok=2908 checksum_bad=0 | radio=LISTENING rx=18
+18:06:18.710 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=101,lat=10.295818,lon=123.880688,sat=12 | gps_chars=177453 checksum_ok=2987 checksum_bad=0 | radio=LISTENING rx=18
+18:06:23.714 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=42,lat=10.295753,lon=123.880697,sat=12 | gps_chars=182276 checksum_ok=3068 checksum_bad=0 | radio=LISTENING rx=18
+18:06:26.922 > RX #19 bytes=83 RSSI=-61 dBm SNR=10.8 dB | AGOS,POS,v=1,node=A,seq=18,fix=VALID,age_ms=204,lat=10.295651,lon=123.880687,sat=12
+18:06:26.932 > RX,193209,1A64,A,18,VALID,83,-61,10.75,360,new,VALID,10.2957225,123.8807087,10.295651,123.880687,8.3,"AGOS,POS,v=1,node=A,seq=18,fix=VALID,age_ms=204,lat=10.295651,lon=123.880687,sat=12"
+18:06:28.715 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=150,lat=10.295704,lon=123.880717,sat=12 | gps_chars=187098 checksum_ok=3150 checksum_bad=0 | radio=LISTENING rx=19
+18:06:33.715 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=212,lat=10.295680,lon=123.880720,sat=12 | gps_chars=191921 checksum_ok=3231 checksum_bad=0 | radio=LISTENING rx=19
+18:06:38.714 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=147,lat=10.295685,lon=123.880720,sat=12 | gps_chars=196744 checksum_ok=3312 checksum_bad=0 | radio=LISTENING rx=19
+18:06:43.715 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=69,lat=10.295689,lon=123.880731,sat=12 | gps_chars=201566 checksum_ok=3393 checksum_bad=0 | radio=LISTENING rx=19
+18:06:48.713 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=270,lat=10.295691,lon=123.880729,sat=12 | gps_chars=206389 checksum_ok=3475 checksum_bad=0 | radio=LISTENING rx=19
+18:06:53.715 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=242,lat=10.295697,lon=123.880726,sat=12 | gps_chars=211211 checksum_ok=3557 checksum_bad=0 | radio=LISTENING rx=19
+18:06:58.715 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=196,lat=10.295704,lon=123.880727,sat=12 | gps_chars=216034 checksum_ok=3639 checksum_bad=0 | radio=LISTENING rx=19
+18:07:03.716 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=316,lat=10.295709,lon=123.880724,sat=12 | gps_chars=220856 checksum_ok=3721 checksum_bad=0 | radio=LISTENING rx=19
+18:07:08.714 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=197,lat=10.295715,lon=123.880723,sat=12 | gps_chars=225679 checksum_ok=3804 checksum_bad=0 | radio=LISTENING rx=19
+18:07:13.712 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=176,lat=10.295720,lon=123.880723,sat=12 | gps_chars=230502 checksum_ok=3885 checksum_bad=0 | radio=LISTENING rx=19
+18:07:18.716 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=260,lat=10.295726,lon=123.880726,sat=12 | gps_chars=235324 checksum_ok=3968 checksum_bad=0 | radio=LISTENING rx=19
+18:07:22.524 > RX #20 bytes=83 RSSI=-99 dBm SNR=9.5 dB | AGOS,POS,v=1,node=A,seq=20,fix=VALID,age_ms=546,lat=10.295651,lon=123.880691,sat=12
+18:07:22.536 > RX,248813,1A64,A,20,VALID,83,-99,9.50,360,new,VALID,10.2957310,123.8807252,10.295651,123.880691,9.6,"AGOS,POS,v=1,node=A,seq=20,fix=VALID,age_ms=546,lat=10.295651,lon=123.880691,sat=12"
+18:07:23.716 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=219,lat=10.295732,lon=123.880722,sat=12 | gps_chars=240147 checksum_ok=4049 checksum_bad=0 | radio=LISTENING rx=20
+18:07:25.363 > RX #21 bytes=83 RSSI=-112 dBm SNR=4.2 dB | AGOS,POS,v=1,node=A,seq=21,fix=VALID,age_ms=491,lat=10.295653,lon=123.880694,sat=12
+18:07:25.374 > RX,251648,1A64,A,21,VALID,83,-112,4.25,343,new,VALID,10.2957337,123.8807185,10.295653,123.880694,9.4,"AGOS,POS,v=1,node=A,seq=21,fix=VALID,age_ms=491,lat=10.295653,lon=123.880694,sat=12"
+18:07:27.821 > RX #22 bytes=82 RSSI=-95 dBm SNR=9.8 dB | AGOS,POS,v=1,node=A,seq=22,fix=VALID,age_ms=55,lat=10.295658,lon=123.880697,sat=12
+18:07:27.830 > RX,254107,1A64,A,22,VALID,82,-95,9.75,360,new,VALID,10.2957550,123.8807072,10.295658,123.880697,10.8,"AGOS,POS,v=1,node=A,seq=22,fix=VALID,age_ms=55,lat=10.295658,lon=123.880697,sat=12"
+18:07:28.715 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=247,lat=10.295766,lon=123.880704,sat=12 | gps_chars=244969 checksum_ok=4132 checksum_bad=0 | radio=LISTENING rx=22
+18:07:33.490 > RX #23 bytes=83 RSSI=-77 dBm SNR=10.2 dB | AGOS,POS,v=1,node=A,seq=23,fix=VALID,age_ms=944,lat=10.295666,lon=123.880702,sat=12
+18:07:33.499 > RX,259775,1A64,A,23,VALID,83,-77,10.25,343,new,VALID,10.2958090,123.8806937,10.295666,123.880702,15.9,"AGOS,POS,v=1,node=A,seq=23,fix=VALID,age_ms=944,lat=10.295666,lon=123.880702,sat=12"
+18:07:33.711 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=4,lat=10.295805,lon=123.880696,sat=12 | gps_chars=249792 checksum_ok=4211 checksum_bad=0 | radio=LISTENING rx=23
+18:07:34.711 > RX #24 bytes=83 RSSI=-85 dBm SNR=10.5 dB | AGOS,POS,v=1,node=A,seq=24,fix=VALID,age_ms=141,lat=10.295669,lon=123.880704,sat=12
+18:07:34.722 > RX,260996,1A64,A,24,VALID,83,-85,10.50,360,new,VALID,10.2957963,123.8806983,10.295669,123.880704,14.2,"AGOS,POS,v=1,node=A,seq=24,fix=VALID,age_ms=141,lat=10.295669,lon=123.880704,sat=12"
+18:07:38.716 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=888,lat=10.295763,lon=123.880700,sat=12 | gps_chars=254614 checksum_ok=4289 checksum_bad=0 | radio=LISTENING rx=24
+18:07:43.716 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=821,lat=10.295736,lon=123.880708,sat=12 | gps_chars=259437 checksum_ok=4367 checksum_bad=0 | radio=LISTENING rx=24
+18:07:48.716 > LOCAL AGOS,POS,v=1,node=B,seq=14,fix=VALID,age_ms=792,lat=10.295746,lon=123.880697,sat=12 | gps_chars=264260 checksum_ok=4445 checksum_bad=0 | radio=LISTENING rx=24

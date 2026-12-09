@@ -33,7 +33,6 @@ volatile bool txDone = false;
 uint32_t txStartedAt = 0;
 uint32_t sequence = 0;
 uint32_t received = 0;
-uint32_t lastStatusAt = 0;
 char outgoing[256];
 size_t outgoingLength = 0;
 const char *outgoingFix = "";
@@ -381,10 +380,6 @@ void loopNode() {
   if (gpsLogging && millis() - lastGpsLogAt >= GPS_LOG_INTERVAL_MS) {
     lastGpsLogAt = millis();
     printGpsRow();
-  }
-  if (millis() - lastStatusAt >= 5000) {
-    lastStatusAt = millis();
-    printStatus();
   }
 }
 #endif
