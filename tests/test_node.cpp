@@ -70,7 +70,7 @@ int main() {
 
   // Machine-readable rows: configuration, TX outcome, first fix and RX rows.
   assert(Serial.output.find("\nCFG,") != std::string::npos);
-  assert(Serial.output.find(",node,A,1,433000000,125000,7,4/5,8,0x12,1,2,") != std::string::npos);
+  assert(Serial.output.find(",node,A,1,433000000,125000,7,4/5,8,0x12,1,17,") != std::string::npos);
   assert(Serial.output.find("\nTX,") != std::string::npos);
   assert(Serial.output.find(",timeout\n") != std::string::npos);
   assert(Serial.output.find("\nFIX,") != std::string::npos);

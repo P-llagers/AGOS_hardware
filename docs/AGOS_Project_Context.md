@@ -102,7 +102,7 @@ documentation task.
 | Build | PlatformIO + Arduino; `esp32dev`; Espressif32 7.0.1; LoRa 0.8.0 and TinyGPSPlus 1.0.3 in node builds. |
 | Environments | `usb_check` (mode 0), `lora_receiver` (1), `lora_sender` (2), `gps_check` (3), `node_a` and `node_b` (4). Current default is `node_a`. |
 | GPS/LoRa peers | Node A/65 and B/66 parse GPS continuously and listen except during TX. `t` sends once; `g` shows status; `h` shows help. No automatic transmissions. |
-| Radio | Raw point-to-point LoRa at 433 MHz, BW125 kHz, SF7, CR4/5, sync word `0x12`, CRC, 2 dBm. No LoRaWAN stack. |
+| Radio | Raw point-to-point LoRa at 433 MHz, BW125 kHz, SF7, CR4/5, sync word `0x12`, CRC, 17 dBm configured TX power (PA_BOOST; 2 dBm before 2026-12-10). No LoRaWAN stack. |
 | Payload | Versioned ASCII position/status packet, maximum 255 bytes. No priority, battery, TTL, mesh, or ACK fields. |
 | GPS validity | Active GPRMC/GNRMC RMC status and location, both at most 5000 ms old; finite latitude/longitude within bounds. `NO_FIX`/`STALE` omit coordinates. |
 | Radio loop | Asynchronous TX, 3000 ms TX timeout, return to RX; GPS diagnostics still run after radio initialization failure. |

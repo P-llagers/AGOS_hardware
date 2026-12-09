@@ -248,7 +248,7 @@ replace adequate regulation. Attach a suitable 433 MHz antenna before transmitti
 2. Connect Node A and upload **lora_sender**. Check for the same initialization line.
 3. Power both nodes with antennas attached. Open the sender monitor at 115200.
 4. After verifying applicable RF operating requirements and test conditions,
-   type `t` and press Enter to send one packet. The 2 dBm setting is a bench
+   type `t` and press Enter to send one packet. The 17 dBm setting is a bench
    starting value, not a statement of permitted Philippine frequency/power use.
 5. The receiver prints `AGOS,TEST,node=A,seq=1` plus RSSI and SNR. A sender's
    `TX complete` alone does not establish that the receiver received anything.

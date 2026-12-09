@@ -100,7 +100,8 @@ defaults, or the user's existing edits incidentally.
 
 The provisional board is classic `esp32dev`; do not reuse this pinout for another
 ESP32 family or guess a GPS breakout's supply/logic rating. Existing Ra-02/SX1278
-settings are 433 MHz, BW 125 kHz, SF7, CR4/5, sync word `0x12`, CRC, 2 dBm.
+settings are 433 MHz, BW 125 kHz, SF7, CR4/5, sync word `0x12`, CRC, 17 dBm
+(configured; raised from 2 dBm on 2026-12-10).
 These are current bench settings, not measured optimums or regulatory approval.
 
 LoRa GPIO: SCK18, MISO19, MOSI23, CS5, RESET14, DIO0=26. GPS TX goes to ESP32
