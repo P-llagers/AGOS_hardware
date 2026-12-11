@@ -109,7 +109,8 @@ documentation task.
 | Reception | Prints peer payload, RSSI, and SNR; no structured validation of peer positions or authentication. |
 | Test logging | CSV rows with self-describing `HDR` lines: `CFG` settings, `TX`, `RX` (RSSI/SNR/frequency error), per-run `SUM` (PDR from declared burst size, loss, duplicates, RSSI/SNR spread), `NOISE`, operator `NOTE`, and in mode 4 `GPS`/`FIX`/`TTFF`. `lora_sender` adds numbered bursts (`b`). Saved via PlatformIO `log2file`; `tools/split_log.py` splits logs. Added 2026-11-18; not yet run on hardware. |
 | Tests present | Host packet checks and production node-loop checks using mock serial/radio/SPI and the real TinyGPSPlus parser. Presence is not a claim these ran during this review. |
-| Gateway/app | Flutter Android/iOS skeleton with web preview now exists in `agos_app`: dashboard, validated ASCII packets, local settings/latest-snapshot database, configurable HTTP polling, demo isolation, mock gateway, and tests. Actual ESP32 gateway firmware and offline maps are not implemented. |
+| Gateway/app | Flutter Android/iOS skeleton with web preview now exists in `agos_app`: dashboard, validated ASCII packets, local settings/latest-snapshot database, configurable HTTP polling, demo isolation, mock gateway, and tests. Offline maps are not implemented. |
+| Gateway firmware | Added 2026-12-11 in `agos_app/gateway/` (user decision): receive-only ESP32 + Ra-02 program on the same radio settings; parses POS v=1, keeps a per-node table (last seq/fix/RSSI/SNR/reception time, last claimed VALID coordinates), prints `CFG`/`RX`/`SUM`/`NODE`/`NOTE`/`NOISE` rows. No TX/ACK, microSD, BLE/Wi-Fi or clock. Built and host-tested; not yet run on hardware. |
 
 Examples below are documentation/test data, not survivor locations:
 
@@ -149,8 +150,8 @@ power schematic.
 
 Open implementation decisions include:
 
-- Implementing gateway firmware in a separate future `agos_app/gateway/` subproject;
-  the Flutter app is now at the `agos_app` root.
+- Gateway firmware now lives in `agos_app/gateway/` (decided 2026-12-11, receive
+  only). Still open: ACK format, microSD logging, phone link, gateway clock.
 - Implementing the documented HTTP snapshot API on ESP32; discovery, precise
   time synchronization, and full history sync remain open.
 - Current ASCII protocol evolution versus a fully specified binary protocol.

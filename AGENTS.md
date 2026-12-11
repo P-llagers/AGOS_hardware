@@ -36,9 +36,17 @@ Gateway firmware and the Flutter app are separate programs even if kept together
 Currently this repository contains PlatformIO/Arduino bring-up and bidirectional
 GPS/LoRa nodes. The sibling `agos_app` now contains a Flutter skeleton, HTTP client,
 local cache, and simulated gateway for development; read its README and guidance.
-Mesh, ACKs, rescue classification, immersion/SOS inputs, battery sensing, real
-gateway firmware/logging, and offline maps remain unimplemented. A working app
+Mesh, ACKs, rescue classification, immersion/SOS inputs, battery sensing,
+gateway microSD logging/phone link, and offline maps remain unimplemented. A working app
 preview or HTTP mock does not establish a working LoRa-to-phone integration.
+
+On 2026-12-11 the user chose node A -> Master Gateway as the next link test and
+placed the gateway program in `agos_app/gateway/` (separate PlatformIO project).
+It is receive-only: it parses the unchanged POS v=1 packets, keeps a node table
+and prints CSV rows over USB; it sends no ACKs. Node A still sends only on `t`.
+It keeps verbatim copies of `include/hardware.h`, `link_stats.h` and
+`test_log.h`; after changing any of them, copy them over and run
+`agos_app/gateway/tools/check_shared.py`. Built and host-tested, not yet run on hardware.
 
 ## Files and build configuration
 
@@ -60,7 +68,8 @@ preview or HTTP mock does not establish a working LoRa-to-phone integration.
 - `README.md`, `docs/AGOS_ESP32_LoRa_GPS_Wiring_Guide.md`: operating and wiring
   references; reconcile differences against source and verified hardware.
 
-At inspection, `default_envs = node_a`; `node_a` is ID A (65), `node_b` is ID B
+At inspection, `default_envs = node_a` (`node_b` as of 2026-12-11, a user
+change; pass `-e` explicitly); `node_a` is ID A (65), `node_b` is ID B
 (66). Both use mode 4. Other environments are `usb_check`, `lora_receiver`,
 `lora_sender`, and `gps_check`. Dependencies are Espressif32 7.0.1, Arduino,
 LoRa 0.8.0, and TinyGPSPlus 1.0.3 where configured. Do not change versions,

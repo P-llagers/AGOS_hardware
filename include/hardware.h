@@ -17,6 +17,8 @@ constexpr unsigned long GPS_BAUD = 9600;
 // defined once here and printed in each board's CFG log line. These are bench
 // settings, not measured optimums or a regulatory approval. Changing any value
 // here changes it for every environment; rebuild and reflash BOTH boards.
+// The Master Gateway (agos_app/gateway) keeps a verbatim copy of this file:
+// copy it there too and run agos_app/gateway/tools/check_shared.py.
 constexpr long LORA_BANDWIDTH_HZ = 125000L;
 constexpr int LORA_SPREADING_FACTOR = 7;
 constexpr int LORA_CODING_RATE_DENOM = 5;  // coding rate 4/5

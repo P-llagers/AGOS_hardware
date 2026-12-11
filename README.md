@@ -292,6 +292,11 @@ using coordinates in rescue packets. This diagnostic does not parse positions.
 ## Next integration milestone
 
 After bidirectional GPS packets pass, add gateway logging and delivery confirmation.
+
+Node A -> Master Gateway (2026-12-11): flash node A with `pio run -e node_a -t upload`
+(the default environment is now `node_b`) and the gateway board from
+`agos_app/gateway` (`pio run -e gateway -t upload`). The gateway is receive-only;
+its README has the test procedure. Node A is unchanged and still sends on `t`.
 Record missing packets and test conditions for thesis experiments. Mesh/ACK/TTL
 work comes after the basic link is measured. Do not use sample coordinates as
 real survivor locations.
