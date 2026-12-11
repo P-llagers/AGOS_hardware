@@ -10,7 +10,9 @@ prototype for life-vest survivor localization and rescue prioritization. These
 are wearable survivor nodes, not a generic environmental sensor network.
 
 Read [docs/AGOS_Project_Context.md](docs/AGOS_Project_Context.md) for the proposal
-summary, page references, implementation status, and unresolved decisions. The
+summary, page references, implementation status, and unresolved decisions.
+Read [docs/AGOS_Work_Log.md](docs/AGOS_Work_Log.md) for dated user decisions,
+what was built and verified, open questions and ideas; append to it each session. The
 source proposal is [docs/reference/AGOS_LEAR.pdf](docs/reference/AGOS_LEAR.pdf).
 
 - Follow the user's current instructions and explicit decisions. Treat the
@@ -37,16 +39,21 @@ Currently this repository contains PlatformIO/Arduino bring-up and bidirectional
 GPS/LoRa nodes. The sibling `agos_app` now contains a Flutter skeleton, HTTP client,
 local cache, and simulated gateway for development; read its README and guidance.
 Mesh, ACKs, rescue classification, immersion/SOS inputs, battery sensing,
-gateway microSD logging/phone link, and offline maps remain unimplemented. A working app
+gateway microSD logging, and offline maps remain unimplemented. A working app
 preview or HTTP mock does not establish a working LoRa-to-phone integration.
 
 On 2026-12-11 the user chose node A -> Master Gateway as the next link test and
 placed the gateway program in `agos_app/gateway/` (separate PlatformIO project).
-It is receive-only: it parses the unchanged POS v=1 packets, keeps a node table
-and prints CSV rows over USB; it sends no ACKs. Node A still sends only on `t`.
-It keeps verbatim copies of `include/hardware.h`, `link_stats.h` and
-`test_log.h`; after changing any of them, copy them over and run
-`agos_app/gateway/tools/check_shared.py`. Built and host-tested, not yet run on hardware.
+It is LoRa receive-only: it parses the unchanged POS v=1 packets, keeps a node
+table and prints CSV rows over USB; it sends no ACKs. The same day the user chose
+Wi-Fi for the phone link: the gateway runs soft AP `AGOS-GATEWAY` and serves the
+app's `GET /api/v1/snapshot`. It also has its own GPS (same module and pins as
+node A) and logs the gateway->node `dist_m`; `LOG_SCHEMA` became 2 for that
+(node columns unchanged). Node A still sends only on `t`.
+It keeps verbatim copies of `include/hardware.h`, `link_stats.h`, `test_log.h`
+and `position_packet.h`; after changing any of them, copy them over and run
+`agos_app/gateway/tools/check_shared.py`. Built and host-tested; Wi-Fi/HTTP,
+gateway GPS and over-the-air reception are not yet verified on hardware.
 
 ## Files and build configuration
 
@@ -109,8 +116,9 @@ defaults, or the user's existing edits incidentally.
 
 The provisional board is classic `esp32dev`; do not reuse this pinout for another
 ESP32 family or guess a GPS breakout's supply/logic rating. Existing Ra-02/SX1278
-settings are 433 MHz, BW 125 kHz, SF7, CR4/5, sync word `0x12`, CRC, 17 dBm
-(configured; raised from 2 dBm on 2026-12-10).
+settings are 433 MHz, BW 125 kHz, SF7, CR4/5, sync word `0x12`, CRC, 10 dBm
+(configured; 2 dBm until 2026-12-10, 17 dBm on 2026-12-10, 10 dBm from 2026-12-11
+after node A crashed or timed out on TX at 17 dBm; cause not yet confirmed).
 These are current bench settings, not measured optimums or regulatory approval.
 
 LoRa GPIO: SCK18, MISO19, MOSI23, CS5, RESET14, DIO0=26. GPS TX goes to ESP32

@@ -248,7 +248,7 @@ replace adequate regulation. Attach a suitable 433 MHz antenna before transmitti
 2. Connect Node A and upload **lora_sender**. Check for the same initialization line.
 3. Power both nodes with antennas attached. Open the sender monitor at 115200.
 4. After verifying applicable RF operating requirements and test conditions,
-   type `t` and press Enter to send one packet. The 17 dBm setting is a bench
+   type `t` and press Enter to send one packet. The 10 dBm setting is a bench
    starting value, not a statement of permitted Philippine frequency/power use.
 5. The receiver prints `AGOS,TEST,node=A,seq=1` plus RSSI and SNR. A sender's
    `TX complete` alone does not establish that the receiver received anything.
@@ -295,8 +295,9 @@ After bidirectional GPS packets pass, add gateway logging and delivery confirmat
 
 Node A -> Master Gateway (2026-12-11): flash node A with `pio run -e node_a -t upload`
 (the default environment is now `node_b`) and the gateway board from
-`agos_app/gateway` (`pio run -e gateway -t upload`). The gateway is receive-only;
-its README has the test procedure. Node A is unchanged and still sends on `t`.
+`agos_app/gateway` (`pio run -e gateway -t upload`). The gateway is LoRa
+receive-only and serves the Flutter app over its own Wi-Fi AP (`AGOS-GATEWAY`,
+`http://192.168.4.1`); its README has the test procedure. Node A is unchanged and still sends on `t`.
 Record missing packets and test conditions for thesis experiments. Mesh/ACK/TTL
 work comes after the basic link is measured. Do not use sample coordinates as
 real survivor locations.

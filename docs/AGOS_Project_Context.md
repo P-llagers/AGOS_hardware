@@ -102,7 +102,7 @@ documentation task.
 | Build | PlatformIO + Arduino; `esp32dev`; Espressif32 7.0.1; LoRa 0.8.0 and TinyGPSPlus 1.0.3 in node builds. |
 | Environments | `usb_check` (mode 0), `lora_receiver` (1), `lora_sender` (2), `gps_check` (3), `node_a` and `node_b` (4). Current default is `node_a`. |
 | GPS/LoRa peers | Node A/65 and B/66 parse GPS continuously and listen except during TX. `t` sends once; `g` shows status; `h` shows help. No automatic transmissions. |
-| Radio | Raw point-to-point LoRa at 433 MHz, BW125 kHz, SF7, CR4/5, sync word `0x12`, CRC, 17 dBm configured TX power (PA_BOOST; 2 dBm before 2026-12-10). No LoRaWAN stack. |
+| Radio | Raw point-to-point LoRa at 433 MHz, BW125 kHz, SF7, CR4/5, sync word `0x12`, CRC, 10 dBm configured TX power (PA_BOOST; 2 dBm before 2026-12-10, 17 dBm on 2026-12-10, 10 dBm from 2026-12-11). No LoRaWAN stack. |
 | Payload | Versioned ASCII position/status packet, maximum 255 bytes. No priority, battery, TTL, mesh, or ACK fields. |
 | GPS validity | Active GPRMC/GNRMC RMC status and location, both at most 5000 ms old; finite latitude/longitude within bounds. `NO_FIX`/`STALE` omit coordinates. |
 | Radio loop | Asynchronous TX, 3000 ms TX timeout, return to RX; GPS diagnostics still run after radio initialization failure. |
@@ -110,7 +110,7 @@ documentation task.
 | Test logging | CSV rows with self-describing `HDR` lines: `CFG` settings, `TX`, `RX` (RSSI/SNR/frequency error), per-run `SUM` (PDR from declared burst size, loss, duplicates, RSSI/SNR spread), `NOISE`, operator `NOTE`, and in mode 4 `GPS`/`FIX`/`TTFF`. `lora_sender` adds numbered bursts (`b`). Saved via PlatformIO `log2file`; `tools/split_log.py` splits logs. Added 2026-11-18; not yet run on hardware. |
 | Tests present | Host packet checks and production node-loop checks using mock serial/radio/SPI and the real TinyGPSPlus parser. Presence is not a claim these ran during this review. |
 | Gateway/app | Flutter Android/iOS skeleton with web preview now exists in `agos_app`: dashboard, validated ASCII packets, local settings/latest-snapshot database, configurable HTTP polling, demo isolation, mock gateway, and tests. Offline maps are not implemented. |
-| Gateway firmware | Added 2026-12-11 in `agos_app/gateway/` (user decision): receive-only ESP32 + Ra-02 program on the same radio settings; parses POS v=1, keeps a per-node table (last seq/fix/RSSI/SNR/reception time, last claimed VALID coordinates), prints `CFG`/`RX`/`SUM`/`NODE`/`NOTE`/`NOISE` rows. No TX/ACK, microSD, BLE/Wi-Fi or clock. Built and host-tested; not yet run on hardware. |
+| Gateway firmware | Added 2026-12-11 in `agos_app/gateway/` (user decision): receive-only ESP32 + Ra-02 program on the same radio settings; parses POS v=1, keeps a per-node table (last seq/fix/RSSI/SNR/reception time, last claimed VALID coordinates), prints `CFG`/`RX`/`SUM`/`NODE`/`NOTE`/`NOISE` rows. Same day (user decisions): gateway GPS (RX `dist_m`, `GPS`/`FIX`/`TTFF` rows, `LOG_SCHEMA` 2); Wi-Fi soft AP `AGOS-GATEWAY` at `192.168.4.1` serving the app's `GET /api/v1/snapshot`; the app's Settings regained an address field + Connect. No LoRa TX/ACK, microSD or clock. Boot with Ra-02 PASS seen on hardware (receive-only build); Wi-Fi/HTTP and over-the-air reception not yet verified. |
 
 Examples below are documentation/test data, not survivor locations:
 
@@ -150,10 +150,11 @@ power schematic.
 
 Open implementation decisions include:
 
-- Gateway firmware now lives in `agos_app/gateway/` (decided 2026-12-11, receive
-  only). Still open: ACK format, microSD logging, phone link, gateway clock.
-- Implementing the documented HTTP snapshot API on ESP32; discovery, precise
-  time synchronization, and full history sync remain open.
+- Gateway firmware now lives in `agos_app/gateway/` (decided 2026-12-11, LoRa
+  receive only). Phone link decided 2026-12-11: gateway Wi-Fi AP + the HTTP
+  snapshot API (implemented, not yet verified on hardware). Still open: ACK
+  format, microSD logging, gateway clock, discovery, precise time
+  synchronization, full history sync, and a real AP password policy.
 - Current ASCII protocol evolution versus a fully specified binary protocol.
 - Node identity across reboot, deduplication, TTL/ACK rules, and relay scheduling.
 - Priority thresholds, conflicting-state precedence, and telemetry timeouts.
@@ -161,12 +162,13 @@ Open implementation decisions include:
 - Real-device validation for Android/iOS, offline tile packaging/renderer, full
   history storage, and release identity/signing. Initial app dependencies and
   latest-snapshot storage are configured; see the app README.
-- Position source for distance/bearing (for example phone or gateway GPS).
+- Position source for distance/bearing: decided 2026-12-11, the gateway's own
+  GPS (same module as the nodes). Not yet verified on hardware.
 - Verified RF operating requirements and actual hardware/power specifications.
 
 Do not fill these gaps by presenting guesses as proposal requirements. The Wi-Fi
-transport itself is specified by the proposal; BLE was an earlier assistant-raised
-option in chat, not an accepted change from the user.
+transport itself is specified by the proposal. `agos_app` recorded a 2026-11-28
+BLE-only decision; on 2026-12-11 the user chose the gateway Wi-Fi AP instead.
 
 ## Research claims and validation targets
 

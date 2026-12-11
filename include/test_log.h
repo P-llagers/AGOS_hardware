@@ -17,7 +17,10 @@
 #include "link_stats.h"
 
 namespace agos {
-constexpr int LOG_SCHEMA = 1;  // bump when a column changes
+// Bump when a column changes. 2 (2026-12-11): the Master Gateway (agos_app/gateway)
+// RX row gained local_fix,local_lat,local_lon,dist_m and the gateway gained
+// GPS/FIX/TTFF rows. Node (mode 0-4) columns are unchanged from schema 1.
+constexpr int LOG_SCHEMA = 2;
 
 inline uint16_t newSessionId() {
   // Distinguishes boots in the same log; restarts are otherwise invisible
